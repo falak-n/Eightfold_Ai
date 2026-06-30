@@ -1,0 +1,17 @@
+Name: Alex Rivera
+Email: alex.rivera@email.com
+Phone: 415-555-0198
+
+Headline: Full-stack engineer specializing in Node.js
+
+Notes: Strong communicator. 6+ years of experience building scalable APIs.
+Mentioned skills: javascript, react, kubernetes.
+
+Experience:
+- Senior Software Engineer at Acme Corp (2021-03 - present)
+- Software Engineer at Startup Labs (2018-06 - 2021-02)
+
+Education:
+- B.S., UC Berkeley, 2018
+
+GitHub: https://github.com/alexrivera-dev

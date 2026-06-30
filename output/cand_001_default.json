@@ -1,0 +1,161 @@
+{
+  "candidate_id": "CAND-001",
+  "full_name": "Alex Rivera",
+  "emails": [
+    "alex.rivera@email.com"
+  ],
+  "phones": [
+    "+14155550198"
+  ],
+  "location": {
+    "city": "San Francisco",
+    "region": "California",
+    "country": "US"
+  },
+  "links": {
+    "linkedin": "https://linkedin.com/in/alexrivera-dev",
+    "github": "https://github.com/alexrivera-dev",
+    "portfolio": null,
+    "other": []
+  },
+  "headline": "Senior Software Engineer",
+  "years_experience": 6,
+  "skills": [
+    {
+      "name": "AWS",
+      "confidence": 0.88,
+      "sources": [
+        "ats_json"
+      ]
+    },
+    {
+      "name": "Docker",
+      "confidence": 0.88,
+      "sources": [
+        "ats_json"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "confidence": 0.93,
+      "sources": [
+        "ats_json",
+        "recruiter_notes"
+      ]
+    },
+    {
+      "name": "Kubernetes",
+      "confidence": 0.55,
+      "sources": [
+        "recruiter_notes"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "confidence": 0.93,
+      "sources": [
+        "ats_json",
+        "recruiter_notes"
+      ]
+    },
+    {
+      "name": "React",
+      "confidence": 0.93,
+      "sources": [
+        "ats_json",
+        "recruiter_notes"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "confidence": 0.88,
+      "sources": [
+        "ats_json"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Acme Corp",
+      "title": "Senior Software Engineer",
+      "start": "2021-03",
+      "end": null,
+      "summary": "Backend services in Node.js and TypeScript."
+    },
+    {
+      "company": "Startup Labs",
+      "title": "Software Engineer",
+      "start": "2018-06",
+      "end": "2021-02",
+      "summary": null
+    },
+    {
+      "company": "Acme Corp",
+      "title": "Software Engineer",
+      "start": null,
+      "end": null,
+      "summary": null
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "degree": "B.S.",
+      "field": "Computer Science",
+      "end_year": 2018
+    }
+  ],
+  "provenance": [
+    {
+      "field": "emails",
+      "source": "multi",
+      "method": "union_all_sources"
+    },
+    {
+      "field": "phones",
+      "source": "multi",
+      "method": "union_all_sources"
+    },
+    {
+      "field": "location",
+      "source": "ats_json",
+      "method": "direct_field"
+    },
+    {
+      "field": "links",
+      "source": "ats_json",
+      "method": "direct_field"
+    },
+    {
+      "field": "skills",
+      "source": "multi",
+      "method": "union_dedupe"
+    },
+    {
+      "field": "experience",
+      "source": "ats_json",
+      "method": "highest_priority_source_list"
+    },
+    {
+      "field": "education",
+      "source": "ats_json",
+      "method": "highest_priority_source_list"
+    },
+    {
+      "field": "full_name",
+      "source": "ats_json",
+      "method": "direct_field"
+    },
+    {
+      "field": "headline",
+      "source": "ats_json",
+      "method": "direct_field"
+    },
+    {
+      "field": "years_experience",
+      "source": "ats_json",
+      "method": "direct_field"
+    }
+  ],
+  "overall_confidence": 0.8
+}

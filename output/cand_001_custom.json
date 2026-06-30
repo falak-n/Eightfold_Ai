@@ -1,0 +1,15 @@
+{
+  "full_name": "Alex Rivera",
+  "primary_email": "alex.rivera@email.com",
+  "phone": "+14155550198",
+  "skills": [
+    "AWS",
+    "Docker",
+    "JavaScript",
+    "Kubernetes",
+    "Node.js",
+    "React",
+    "TypeScript"
+  ],
+  "overall_confidence": 0.8
+}

@@ -1,0 +1,68 @@
+{
+  "candidates": [
+    {
+      "applicant_id": "CAND-001",
+      "contact": {
+        "fullName": "Alex Rivera",
+        "emailAddress": "alex.rivera@email.com",
+        "mobile": "+14155550198",
+        "linkedIn": "https://linkedin.com/in/alexrivera-dev",
+        "github": "https://github.com/alexrivera-dev"
+      },
+      "summary": {
+        "professionalTitle": "Senior Software Engineer",
+        "totalYears": 6
+      },
+      "address": {
+        "city": "San Francisco",
+        "state": "California",
+        "country": "US"
+      },
+      "workHistory": [
+        {
+          "employer": "Acme Corp",
+          "role": "Senior Software Engineer",
+          "startDate": "2021-03",
+          "endDate": "present",
+          "description": "Backend services in Node.js and TypeScript."
+        },
+        {
+          "employer": "Startup Labs",
+          "role": "Software Engineer",
+          "startDate": "2018-06",
+          "endDate": "2021-02"
+        }
+      ],
+      "educationHistory": [
+        {
+          "school": "UC Berkeley",
+          "degreeType": "B.S.",
+          "major": "Computer Science",
+          "graduationYear": 2018
+        }
+      ],
+      "skillsList": ["JavaScript", "typescript", "node", "React", "AWS", "docker"]
+    },
+    {
+      "applicant_id": "CAND-002",
+      "contact": {
+        "fullName": "Jordan Lee",
+        "emailAddress": "jordan.lee@workmail.io",
+        "mobile": "3125554422"
+      },
+      "summary": {
+        "professionalTitle": "Data Analyst",
+        "totalYears": 4
+      },
+      "workHistory": [
+        {
+          "employer": "DataWorks",
+          "role": "Data Analyst",
+          "startDate": "03/2022",
+          "endDate": null
+        }
+      ],
+      "skillsList": ["Python", "SQL", "postgres"]
+    }
+  ]
+}

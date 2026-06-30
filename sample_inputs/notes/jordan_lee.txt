@@ -1,0 +1,13 @@
+Candidate: Jordan Lee
+Email: jordan.lee@workmail.io
+
+Role: Analytics lead with Python and SQL focus.
+4 years of experience in data pipelines.
+
+Skills: python, sql, machine learning
+
+Experience:
+- Data Analyst at DataWorks (2022-03 - present)
+
+Education:
+- B.A., Northwestern University, 2020

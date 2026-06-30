@@ -1,0 +1,31 @@
+{
+  "name": "eightfold-candidate-transformer",
+  "version": "1.0.0",
+  "description": "Multi-source candidate data transformer for Eightfold assignment",
+  "type": "module",
+  "bin": {
+    "transform": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "transform": "npm run build && node dist/cli.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "csv-parse": "^5.6.0",
+    "libphonenumber-js": "^1.11.18",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@types/pdfkit": "^0.17.6",
+    "pdfkit": "^0.19.1",
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.8"
+  }
+}
